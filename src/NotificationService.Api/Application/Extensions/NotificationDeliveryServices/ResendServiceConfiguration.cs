@@ -1,4 +1,4 @@
-﻿using NotificationService.Api.Application.Services.Implementations;
+﻿using NotificationService.Api.Application.Services;
 using NotificationService.Api.Application.Services.Interfaces;
 using Resend;
 
