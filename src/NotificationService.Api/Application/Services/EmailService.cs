@@ -1,7 +1,7 @@
 ﻿using NotificationService.Api.Application.Services.Interfaces;
 using Resend;
 
-namespace NotificationService.Api.Application.Services.Implementations;
+namespace NotificationService.Api.Application.Services;
 
 public class EmailService(IResend resend) : IEmailService
 {
